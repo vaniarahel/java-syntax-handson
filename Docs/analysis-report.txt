@@ -1,0 +1,45 @@
+Bagian A
+1. penamaan didepan tidak boleh memakai angka, spasi, dan kata kunci java.
+coding sesudah dibenarkan:
+public class SyntaxChecker { //harus sama dengan nama filenya
+       public static void main(String[] args) {
+           // Coba identifikasi kesalahan dalam kode berikut
+           int number = 10; //penamaan didepan tidak boleh memakai angka
+           String firstname = "Budi"; //tidak boleh memakai spasi
+           int Class = 25; //tidak boleh memakai kata kunci java
+           System.out.println("Hello World"); //pake titik koma
+           boolean isActive = true; //tidak boleh memakai spasi
+           double nilairata = 85.5; //tidak boleh memakai spasi
+2. - String namaLengkap
+   - int nomorIndukMahasiswa
+   - String alamatRumah
+   penamaan ini huruf pertamanya kecil
+3. yang terjadi adalah akan keluar output seperti ini:
+java: class syntaxchecker is public, should be declared in a file named syntaxchecker.java
+(program tidak bisa dijalankan)
+
+Bagian B
+1. perbedaan penggunaan int dan double
+    - int : hanya bilangan bulat saja yang bisa diinput
+    - double : bilangan pecahan juga bisa diinput
+2.nilai yang mengalami data loss paling signifikan adalah pada kasus Sistem Penilaian.
+  Ini karena casting dari double (87.65) ke int menghilangkan bagian desimal secara keseluruhan
+  contoh output : saat outputnya adalah saya ingin menginput nilai yang memiliki nilai desimal
+  nanti yang akan terinput hanya angka bulatnya saja dan angka desimal yang dibelakangnya tidak diikut sertakan.
+3.hasil yang muncul adalah
+   java: incompatible types: possible lossy conversion from int to byte
+   hasilnya seperti itu dikarenakan nilai 300 itu sudah melibihi batas maksimum dari tipe data byte
+4. menurut saya konversi tipe data yang paling berisiko menyebabkan kesalahan adalah tipe data int.
+   karena bisa menyebabkan kesalahan besar disebabkan oleh batas maksimum in dan jika melebihi batas maksimumnya
+   nanti akat berputar kembali ke nilai yang paling kecilnya. maka dari itu bisa menyebabkan kesalahan besar.
+
+Bagian C
+1. metode scanner yang saya gunakan adalah nextLine(), nextInt(), nextDouble(), nextFloat(), dan nextBoolean()
+    - nextLine(): digunakan untuk membaca tipe data string, yaitu teks dan yang mengandung spasi (nama, nim, jurusan)
+    - nextInt(): digunakan untuk membaca tipe data int, yaitu bilangan bulat (umur, semester saat ini, dan tahun masuk)
+    - nextDouble(): digunakan untuk membaca tipe data double, yaitu desimal (IPK)
+    - nextFloat(): digunakan untuk membaca tipe data float, yaitu bilangan desimal dengan presisi lebih rendah (tinggi badan)
+    - nextBoolean(): digunakan untuk membaca input true atau false
+2. jika user memasukan angka diluar rentang 0-100 nanti akan keluar seperti ini:
+   Error: Nilai harus antara 0 dan 100!
+   dan akan meminta user untuk memasukan ulang nilai
